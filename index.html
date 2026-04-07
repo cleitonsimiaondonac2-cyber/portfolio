@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cleiton Ndona — Portfólio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="#" class="nav-logo" data-page="home">Cleiton<span>.dev</span></a>
+      <ul class="nav-links">
+        <li><a href="#home" class="nav-link active" data-page="home">Início</a></li>
+        <li><a href="#dev" class="nav-link" data-page="dev">Dev</a></li>
+        <li><a href="#tec" class="nav-link" data-page="tec">Tec/Eng</a></li>
+        <li><a href="#hibrido" class="nav-link" data-page="hibrido">Híbrido</a></li>
+        <li><a href="#contato" class="nav-link" data-page="contato">Contato</a></li>
+      </ul>
+      <button class="nav-toggle" aria-label="Menu">&#9776;</button>
+    </div>
+  </nav>
+
+  <!-- HOME -->
+  <section id="home" class="section active">
+
+    <div class="hero">
+      <div class="hero-content">
+        <p class="hero-greeting">Olá, eu sou</p>
+        <h1 class="hero-name">Cleiton Simião Ndona</h1>
+        <p class="hero-tagline">Desenvolvedor e técnico — sistemas eletrónicos, automação e aplicações web.</p>
+        <div class="hero-actions">
+          <a href="#" class="btn btn-primary" onclick="showSection('projects')">Ver Projetos</a>
+          <a href="#" class="btn btn-outline" onclick="showSection('contato')">Contato</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="container">
+      <h2 class="section-title">O que faço</h2>
+      <div class="pillars">
+        <div class="pillar">
+          <span class="pillar-icon">&#128187;</span>
+          <h3>Desenvolvimento</h3>
+          <p>Aplicações web com JavaScript e React, integradas com Firebase, focadas em resolver problemas reais.</p>
+        </div>
+        <div class="pillar">
+          <span class="pillar-icon">&#9881;&#65039;</span>
+          <h3>Electrónica</h3>
+          <p>Projectos com Arduino, ESP32, sensores e automação — do circuito à execução.</p>
+        </div>
+        <div class="pillar">
+          <span class="pillar-icon">&#128279;</span>
+          <h3>Sistemas Integrados</h3>
+          <p>Hardware e software conectados: monitoramento remoto, IoT e dashboards em tempo real.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="container">
+      <h2 class="section-title" id="projects-home">Destaques</h2>
+
+      <div class="card-grid">
+        <div class="card">
+          <div class="card-badge">Híbrido</div>
+          <h3>Sistema de Monitoramento de Energia</h3>
+          <p class="card-desc">Problema: dificuldade em acompanhar consumo eléctrico em tempo real. Solução: sistema com ESP32 e dashboard web para leitura remota.</p>
+          <div class="card-tags">
+            <span>ESP32</span>
+            <span>MQTT</span>
+            <span>React</span>
+            <span>Firebase</span>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-badge">Dev</div>
+          <h3>Sistema de Gestão de Microcrédito</h3>
+          <p class="card-desc">Problema: falta de controle eficiente em microcrédito — registos, pagamentos e dívidas se perdem. Solução: plataforma digital para gerenciar clientes, empréstimos e histórico financeiro.</p>
+          <div class="card-tags">
+            <span>React</span>
+            <span>Firebase</span>
+            <span>JavaScript</span>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-badge">Tec</div>
+          <h3>Automação Residencial com Arduino</h3>
+          <p class="card-desc">Problema: controlo doméstico requer soluções caras. Solução: sistema com sensores de presença, luminosidade e relés para activação automática.</p>
+          <div class="card-tags">
+            <span>Arduino</span>
+            <span>Sensores</span>
+            <span>Relés</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="container">
+      <h2 class="section-title">Sobre</h2>
+      <div class="about-card">
+        <p>Sou um técnico e desenvolvedor com experiência real em manutenção de sistemas e diagnóstico de falhas — incluindo passagem pelo Aeroporto de Maputo, onde trabalhei em manutenção correctiva e preventiva.</p>
+        <p>O meu foco é criar soluções práticas e funcionais, combinando hardware e software quando necessário. Não invento complexidade: resolvo problemas.</p>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- ALL PROJECTS -->
+  <section id="projects" class="section">
+    <div class="container">
+      <h2 class="section-title">Todos os Projetos</h2>
+      <p class="section-subtitle">Visão geral organizada por categoria.</p>
+
+      <div class="filter-bar">
+        <button class="filter-btn active" data-filter="all">Todos</button>
+        <button class="filter-btn" data-filter="dev">Dev</button>
+        <button class="filter-btn" data-filter="tec">Tec/Eng</button>
+        <button class="filter-btn" data-filter="hibrido">Híbrido</button>
+      </div>
+
+      <div class="card-grid" id="all-projects-grid">
+        <!-- Dev -->
+        <div class="card" data-category="dev">
+          <div class="card-badge">Dev</div>
+          <h3>Calculadora de Materiais de Construção</h3>
+          <p class="card-desc">Estimativa automatizada de materiais com base em dados do utilizador. Interface simples, dados persistentes via Firebase.</p>
+          <div class="card-tags"><span>React</span><span>Firebase</span></div>
+        </div>
+        <div class="card" data-category="dev">
+          <div class="card-badge">Dev</div>
+          <span class="status-badge status-dev">Em desenvolvimento</span>
+          <h3>Sistema de Gestão de Microcrédito</h3>
+          <p class="card-desc">Plataforma para gerenciar clientes, empréstimos, pagamentos e histórico financeiro com potencial comercial real.</p>
+          <div class="card-tags"><span>React</span><span>Firebase</span><span>JavaScript</span></div>
+        </div>
+        <div class="card" data-category="dev">
+          <div class="card-badge">Dev</div>
+          <span class="status-badge status-dev">Em desenvolvimento</span>
+          <h3>Sistema de Gestão de Projetos</h3>
+          <p class="card-desc">Task manager com organização por status e acompanhamento de progresso — mostra lógica de sistemas.</p>
+          <div class="card-tags"><span>React</span><span>Firebase</span></div>
+        </div>
+        <div class="card" data-category="dev">
+          <div class="card-badge">Dev</div>
+          <span class="status-badge status-dev">Em desenvolvimento</span>
+          <h3>Sistema de Gestão de Clientes</h3>
+          <p class="card-desc">CRM básico — cadastro de clientes, histórico de interações, pesquisa e filtragem. Base para sistema mais avançado.</p>
+          <div class="card-tags"><span>React</span><span>Base de dados</span></div>
+        </div>
+        <div class="card" data-category="dev">
+          <div class="card-badge">Dev</div>
+          <h3>Sites e Páginas Web</h3>
+          <p class="card-desc">Desenvolvimento contínuo de interfaces web responsivas, interativas e com integração a backend.</p>
+          <div class="card-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>React</span></div>
+        </div>
+
+        <!-- Tec -->
+        <div class="card" data-category="tec">
+          <div class="card-badge">Tec</div>
+          <h3>Automação Residencial com Arduino</h3>
+          <p class="card-desc">Sensores de presença, luminosidade e relés para activação automática de cargas — protótipo funcional a custo reduzido.</p>
+          <div class="card-tags"><span>Arduino</span><span>Sensores</span><span>Relés</span></div>
+        </div>
+        <div class="card" data-category="tec">
+          <div class="card-badge">Tec</div>
+          <h3>Robô de Vigilância com GSM</h3>
+          <p class="card-desc">Robô autónomo com Arduino, módulo GSM para alertas SMS e sensores ultrassónicos para detecção e navegação.</p>
+          <div class="card-tags"><span>Arduino</span><span>GSM</span><span>Sensores</span></div>
+        </div>
+        <div class="card" data-category="tec">
+          <div class="card-badge">Tec</div>
+          <span class="status-badge status-dev">Em desenvolvimento</span>
+          <h3>Robô para TCC</h3>
+          <p class="card-desc">Projecto académico com sensores, interacção com ambiente e possível controlo remoto — aplicação prática real.</p>
+          <div class="card-tags"><span>Arduino/ESP32</span><span>Sensores</span><span>WiFi/GSM</span></div>
+        </div>
+
+        <!-- Híbrido -->
+        <div class="card" data-category="hibrido">
+          <div class="card-badge">Híbrido</div>
+          <h3>Sistema de Monitoramento de Energia</h3>
+          <p class="card-desc">ESP32 recolhe dados, publica via MQTT para dashboard web em React — monitoramento remoto em tempo real.</p>
+          <div class="card-tags"><span>ESP32</span><span>MQTT</span><span>React</span><span>Firebase</span></div>
+        </div>
+      </div>
+
+      <div style="text-align:center; margin-top:2rem;">
+        <a href="#" class="btn btn-outline" onclick="showSection('home')">Voltar ao Início</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- DEV -->
+  <section id="dev" class="section">
+    <div class="container">
+      <h2 class="section-title">Desenvolvimento</h2>
+      <p class="section-subtitle">Projectos de software e aplicações web.</p>
+
+      <div class="project-detail">
+        <div class="project-header">
+          <h3>Calculadora de Materiais de Construção</h3>
+          <div class="card-tags"><span>React</span><span>Firebase</span></div>
+          <span class="status-badge status-done">Concluído</span>
+        </div>
+        <div class="detail-grid">
+          <div class="detail-item">
+            <h4>Problema</h4>
+            <p>Estimar materiais de construção gera erros frequentes, desperdício de orçamento e atrasos em obras.</p>
+          </div>
+          <div class="detail-item">
+            <h4>Solução</h4>
+            <p>Aplicação web que automatiza o cálculo com base em dados do utilizador — área, tipo de parede, volume — gerando estimativas rápidas.</p>
+          </div>
+          <div class="detail-item">
+            <h4>Resultado</h4>
+            <p>Estimativa directa, com interface simples e dados persistentes via Firebase.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="project-detail">
+        <div class="project-header">
+          <h3>Sistema de Gestão de Microcrédito</h3>
+          <div class="card-tags"><span>React</span><span>Firebase</span><span>JavaScript</span></div>
+          <span class="status-badge status-dev">Em desenvolvimento</span>
+        </div>
+        <div class="detail-grid">
+          <div class="detail-item">
+            <h4>Problema</h4>
+            <p>Falta de controle eficiente em microcrédito — registos, pagamentos e dívidas se perdem.</p>
+          </div>
+          <div class="detail-item">
+            <h4>Solução</h4>
+            <p>Plataforma digital para gerenciar clientes, empréstimos e histórico financeiro com cadastro, registo e controle de pagamentos.</p>
+          </div>
+          <div class="detail-item">
+            <h4>Diferencial</h4>
+            <p>Aplicação com potencial comercial real — resolve um problema que existe no mercado, não apenas académico.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="project-detail">
+        <div class="project-header">
+          <h3>Sistema de Gestão de Projetos</h3>
+          <div class="card-tags"><span>React</span><span>Firebase</span></div>
+          <span class="status-badge status-dev">Em desenvolvimento</span>
+        </div>
+        <div class="detail-grid">
+          <div class="detail-item">
+            <h4>Problema</h4>
+            <p>Dificuldade em gerenciar tarefas e acompanhar o progresso de projectos.</p>
+          </div>
+          <div class="detail-item">
+            <h4>Solução</h4>
+            <p>Task manager com criação de tarefas, organização por status e acompanhamento visual do progresso.</p>
+          </div>
+          <div class="detail-item">
+            <h4>Diferencial</h4>
+            <p>Mostra entendimento de lógica de sistemas — fluxo de estados, persistência e organização de dados.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="project-detail">
+        <div class="project-header">
+          <h3>Sistema de Gestão de Clientes</h3>
+          <div class="card-tags"><span>React</span><span>Base de dados</span></div>
+          <span class="status-badge status-dev">Em desenvolvimento</span>
+        </div>
+        <div class="detail-grid">
+          <div class="detail-item">
+            <h4>Problema</h4>
+            <p>Falta de organização no relacionamento com clientes — dados dispersos, sem histórico.</p>
+          </div>
+          <div class="detail-item">
+            <h4>Solução</h4>
+            <p>Sistema centralizado para cadastro, histórico de interações, pesquisa e filtragem de clientes.</p>
+          </div>
+          <div class="detail-item">
+            <h4>Diferencial</h4>
+            <p>Base para um CRM mais avançado — arquitectura pensada para escalar no futuro.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="project-detail">
+        <div class="project-header">
+          <h3>Sites e Páginas Web</h3>
+          <div class="card-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>React</span></div>
+          <span class="status-badge status-done">Contínuo</span>
+        </div>
+        <div class="detail-grid">
+          <div class="detail-item">
+            <h4>Problema</h4>
+            <p>Necessidade de presença digital e interfaces online funcionais.</p>
+          </div>
+          <div class="detail-item">
+            <h4>Solução</h4>
+            <p>Desenvolvimento de interfaces modernas, responsivas e interactivas com integração a backend quando necessário.</p>
+          </div>
+          <div class="detail-item">
+            <h4>Diferencial</h4>
+            <p>Mostra versatilidade — não só aplicações complexas, mas também presença web prática e imediata.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TEC/ENG -->
+  <section id="tec" class="section">
+    <div class="container">
+      <h2 class="section-title">Electrónica & Engenharia</h2>
+      <p class="section-subtitle">Projectos de hardware, automação e sistemas embarcados.</p>
+
+      <div class="project-detail">
+        <div class="project-header">
+          <h3>Automação Residencial com Arduino</h3>
+          <div class="card-tags"><span>Arduino</span><span>Sensores</span><span>Relés</span></div>
+          <span class="status-badge status-done">Concluído</span>
+        </div>
+        <div class="detail-grid">
+          <div class="detail-item">
+            <h4>Problema</h4>
+            <p>Controlo doméstico requer soluções caras ou complexas de instalar.</p>
+          </div>
+          <div class="detail-item">
+            <h4>Solução</h4>
+            <p>Sistema baseado em Arduino com sensores de presença, luminosidade e relés para activar cargas de forma automática.</p>
+          </div>
+          <div class="detail-item">
+            <h4>Resultado</h4>
+            <p>Protótipo funcional de automação com custo reduzido e peças acessíveis.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="project-detail">
+        <div class="product-header">
+          <h3>Robô de Vigilância</h3>
+          <div class="card-tags"><span>Arduino</span><span>GSM</span><span>Sensores</span></div>
+          <span class="status-badge status-done">Concluído</span>
+        </div>
+        <div class="detail-grid">
+          <div class="detail-item">
+            <h4>Problema</h4>
+            <p>Detectar presença em locais sem infraestrutura fixa de vigilância.</p>
+          </div>
+          <div class="detail-item">
+            <h4>Solução</h4>
+            <p>Robô móvel com Arduino, módulo GSM para alertas SMS e sensores ultrassónicos para detecção e navegação.</p>
+          </div>
+          <div class="detail-item">
+            <h4>Resultado</h4>
+            <p>Sistema autónomo capaz de detectar e notificar movimentações por SMS.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="project-detail">
+        <div class="project-header">
+          <h3>Robô para TCC</h3>
+          <div class="card-tags"><span>Arduino/ESP32</span><span>Sensores</span><span>WiFi/GSM</span></div>
+          <span class="status-badge status-dev">Em desenvolvimento</span>
+        </div>
+        <div class="detail-grid">
+          <div class="detail-item">
+            <h4>Problema</h4>
+            <p>Interação com ambiente e colecta de dados através de sistema robótrico com comunicação remota.</p>
+          </div>
+          <div class="detail-item">
+            <h4>Solução</h4>
+            <p>Robô com sensores para interacção ambiental, Arduino/ESP32 como cérebro e comunicação via WiFi ou GSM para controlo remoto e recepção de dados.</p>
+          </div>
+          <div class="detail-item">
+            <h4>Diferencial</h4>
+            <p>Projecto académico com aplicação prática real — não é apenas simulação.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="project-detail">
+        <div class="project-header">
+          <h3>Experiência — Aeroporto de Maputo</h3>
+          <div class="card-tags"><span>Manutenção</span><span>Diagnóstico</span></div>
+          <span class="status-badge status-done">Experiência real</span>
+        </div>
+        <div class="detail-grid">
+          <div class="detail-item">
+            <h4>Contexto</h4>
+            <p>Estágio em ambiente operacional crítico, onde falhas têm impacto directo.</p>
+          </div>
+          <div class="detail-item">
+            <h4>Actividades</h4>
+            <p>Manutenção correctiva de sistemas, apoio em manutenção preventiva e diagnóstico de falhas em equipamentos.</p>
+          </div>
+          <div class="detail-item">
+            <h4>Resultado</h4>
+            <p>Experiência prática em ambientes reais de produção — diagnóstico rápido, resolução orientada por sintomas.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HÍBRIDO -->
+  <section id="hibrido" class="section">
+    <div class="container">
+      <h2 class="section-title">Híbrido — Hardware + Software</h2>
+      <p class="section-subtitle">Onde electrónica e desenvolvimento se encontram — é aqui que nos diferenciamos.</p>
+
+      <div class="project-detail highlight">
+        <div class="project-header">
+          <h3>Sistema de Monitoramento de Energia</h3>
+          <div class="card-tags"><span>ESP32</span><span>MQTT</span><span>React</span><span>Firebase</span></div>
+          <span class="status-badge status-done">Concluído</span>
+        </div>
+        <div class="detail-grid">
+          <div class="detail-item">
+            <h4>Problema</h4>
+            <p>Dificuldade em acompanhar consumo eléctrico em tempo real — a maioria das soluções é cara ou requer hardware proprietário.</p>
+          </div>
+          <div class="detail-item">
+            <h4>Solução</h4>
+            <p>Sistema completo com ESP32 a recolher dados, publicados via MQTT para um dashboard web em React, com dados persistidos em Firebase.</p>
+          </div>
+          <div class="detail-item">
+            <h4>Resultado</h4>
+            <p>Monitoramento remoto com dados em tempo real, acessível de qualquer navegador.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="project-detail">
+        <div class="project-header">
+          <h3>Robô para TCC</h3>
+          <div class="card-tags"><span>Arduino/ESP32</span><span>Sensores</span><span>WiFi</span><span>React</span></div>
+          <span class="status-badge status-dev">Em desenvolvimento</span>
+        </div>
+        <div class="detail-grid">
+          <div class="detail-item">
+            <h4>Problema</h4>
+            <p>Interação com ambiente físico requer integração de sensores, microcontrolador e interface de visualização.</p>
+          </div>
+          <div class="detail-item">
+            <h4>Solução</h4>
+            <p>Robô com Arduino/ESP32 e sensores para colecta de dados, comunicação WiFi para envio a uma interface web de monitorização.</p>
+          </div>
+          <div class="detail-item">
+            <h4>Diferencial</h4>
+            <p>Combina hardware (sensores + microcontrolador) com software (dashboard web) — exemplo real de integração.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTATO -->
+  <section id="contato" class="section">
+    <div class="container">
+      <h2 class="section-title">Contato</h2>
+      <p class="section-subtitle">Tem um projecto ou problema? Vamos conversar.</p>
+
+      <div class="contact-grid">
+        <a href="mailto:cleitonsimiaondonac2@gmail.com" class="contact-item contact-link">
+          <h3>Email</h3>
+          <p>cleitonsimiaondonac2@gmail.com</p>
+        </a>
+        <div class="contact-item">
+          <h3>Telefone / WhatsApp</h3>
+          <a href="https://wa.me/258875157669" target="_blank" rel="noopener">875 157 669</a><br>
+          <a href="https://wa.me/258834194415" target="_blank" rel="noopener">83 419 4415</a>
+        </div>
+        <div class="contact-item">
+          <h3>Localização</h3>
+          <p>Maputo, Moçambique</p>
+        </div>
+      </div>
+
+      <form class="contact-form" action="#" method="post" onsubmit="sendForm(event)">
+        <h3>Envie uma mensagem directa</h3>
+        <input type="text" name="name" placeholder="Nome" required>
+        <input type="email" name="email" placeholder="Email" required>
+        <textarea name="message" rows="5" placeholder="Mensagem" required></textarea>
+        <button type="submit" class="btn btn-primary">Enviar</button>
+        <p class="form-note">O formulário abre o WhatsApp com a mensagem pronta.</p>
+      </form>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>Cleiton Ndona &copy; 2026 — Maputo, Moçambique</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
