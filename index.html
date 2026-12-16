@@ -1,10 +1,22 @@
 <!DOCTYPE html>
-<html lang="pt-BR">
+<html lang="pt-MZ">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Cleiton Ndona — Portfólio</title>
+  <title>Cleiton Simião Ndona | Desenvolvimento Web, Electrónica e IoT</title>
   <link rel="stylesheet" href="style.css">
+
+  <meta name="description" content="Portfólio de Cleiton Simião Ndona, desenvolvedor web e técnico de Electrónica e Telecomunicações em Moçambique. Projectos de software, IoT e automação.">
+  <link rel="canonical" href="https://cleitonsimiaondonac2-cyber.github.io/portfolio/">
+  <meta property="og:type" content="profile">
+  <meta property="og:locale" content="pt_MZ">
+  <meta property="og:title" content="Cleiton Simião Ndona | Desenvolvimento Web, Electrónica e IoT">
+  <meta property="og:description" content="Portfólio de Cleiton Simião Ndona, desenvolvedor web e técnico de Electrónica e Telecomunicações em Moçambique. Projectos de software, IoT e automação.">
+  <meta property="og:url" content="https://cleitonsimiaondonac2-cyber.github.io/portfolio/">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Cleiton Simião Ndona | Desenvolvimento Web, Electrónica e IoT">
+  <meta name="twitter:description" content="Portfólio de Cleiton Simião Ndona, desenvolvedor web e técnico de Electrónica e Telecomunicações em Moçambique. Projectos de software, IoT e automação.">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "ProfilePage", "url": "https://cleitonsimiaondonac2-cyber.github.io/portfolio/", "mainEntity": {"@type": "Person", "name": "Cleiton Simião Ndona", "url": "https://cleitonsimiaondonac2-cyber.github.io/portfolio/", "jobTitle": "Desenvolvedor web e técnico de Electrónica e Telecomunicações", "knowsAbout": ["Desenvolvimento web", "Electrónica", "Telecomunicações", "Sistemas embarcados", "IoT", "Automação"]}}</script>
 </head>
 <body>
 
@@ -12,14 +24,15 @@
   <nav class="navbar">
     <div class="nav-container">
       <a href="#" class="nav-logo" data-page="home">Cleiton<span>.dev</span></a>
-      <ul class="nav-links">
+      <ul class="nav-links" id="portfolio-nav">
         <li><a href="#home" class="nav-link active" data-page="home">Início</a></li>
         <li><a href="#dev" class="nav-link" data-page="dev">Dev</a></li>
         <li><a href="#tec" class="nav-link" data-page="tec">Tec/Eng</a></li>
         <li><a href="#hibrido" class="nav-link" data-page="hibrido">Híbrido</a></li>
-        <li><a href="#contato" class="nav-link" data-page="contato">Contato</a></li>
+        <li><a href="./chess-game/" class="nav-link jogo-link">Xadrez</a></li>
+        <li><a href="#contato" class="nav-link" data-page="contato">Contacto</a></li>
       </ul>
-      <button class="nav-toggle" aria-label="Menu">&#9776;</button>
+      <button class="nav-toggle" aria-label="Menu" aria-controls="portfolio-nav" aria-expanded="false">&#9776;</button>
     </div>
   </nav>
 
@@ -30,10 +43,10 @@
       <div class="hero-content">
         <p class="hero-greeting">Olá, eu sou</p>
         <h1 class="hero-name">Cleiton Simião Ndona</h1>
-        <p class="hero-tagline">Desenvolvedor e técnico — sistemas eletrónicos, automação e aplicações web.</p>
+        <p class="hero-tagline">Desenvolvedor web e técnico de Electrónica e Telecomunicações em Moçambique. Trabalho em software, sistemas embarcados, IoT e automação.</p>
         <div class="hero-actions">
           <a href="#" class="btn btn-primary" onclick="showSection('projects')">Ver Projetos</a>
-          <a href="#" class="btn btn-outline" onclick="showSection('contato')">Contato</a>
+          <a href="#" class="btn btn-outline" onclick="showSection('contato')">Contacto</a>
         </div>
       </div>
     </div>
@@ -94,6 +107,15 @@
             <span>Relés</span>
           </div>
         </div>
+      </div>
+    </div>
+
+    <div class="container">
+      <div class="card">
+        <div class="card-badge">Jogo</div>
+        <h3>Jogo de xadrez</h3>
+        <p class="card-desc">Uma experiência em JavaScript para dois jogadores no mesmo ecrã.</p>
+        <a class="btn btn-outline" href="./chess-game/">Jogar xadrez</a>
       </div>
     </div>
 
@@ -461,7 +483,7 @@
   <!-- CONTATO -->
   <section id="contato" class="section">
     <div class="container">
-      <h2 class="section-title">Contato</h2>
+      <h2 class="section-title">Contacto</h2>
       <p class="section-subtitle">Tem um projecto ou problema? Vamos conversar.</p>
 
       <div class="contact-grid">

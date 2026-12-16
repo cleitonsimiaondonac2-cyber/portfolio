@@ -150,6 +150,15 @@ body {
   color: var(--accent);
 }
 
+/* Jogo: destaca o link do xadrez */
+.nav-link.jogo-link {
+  background: rgba(251, 113, 133, 0.12);
+  color: var(--accent-rose);
+}
+.nav-link.jogo-link:hover {
+  background: rgba(251, 113, 133, 0.2);
+}
+
 .nav-toggle {
   display: none;
   background: none;

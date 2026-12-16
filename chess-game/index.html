@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Xadrez — Cleiton Ndona</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>♔</text></svg>">
+  <meta name="description" content="Jogo de xadrez para dois jogadores no mesmo ecrã, no portfólio de Cleiton Ndona.">
+  <link rel="canonical" href="https://cleitonsimiaondonac2-cyber.github.io/portfolio/chess-game/">
+</head>
+<body>
+  <header class="game-header">
+    <div class="header-container">
+      <a href="../index.html" class="back-link">← Voltar ao Portfólio</a>
+      <h1>Jogo de Xadrez</h1>
+      <p class="header-subtitle">Dois jogadores · Preto e Branco · Use o mouse para jogar</p>
+    </div>
+  </header>
+
+  <main class="game-container">
+    <div class="game-layout">
+      <!-- Tabuleiro -->
+      <div class="board-wrapper">
+        <div id="board" class="board"></div>
+        <div class="board-controls">
+          <button id="btn-new-game" class="btn btn-outline btn-sm">Novo Jogo</button>
+          <button id="btn-undo" class="btn btn-outline btn-sm" disabled>Desfazer</button>
+        </div>
+      </div>
+
+      <!-- Painel lateral -->
+      <aside class="side-panel">
+        <div class="panel-card">
+          <div class="turn-indicator" id="turn-indicator">
+            <span class="turn-label">Vez do</span>
+            <span class="turn-piece" id="turn-piece">♔</span>
+            <span class="turn-name" id="turn-name">Branco</span>
+          </div>
+          <div class="status-box" id="status-box">
+            <div class="status-label">Estado</div>
+            <div class="status-value" id="status-value">Aguardando início</div>
+          </div>
+          <div class="move-count">
+            <span class="move-label">Movimentos</span>
+            <span class="move-number" id="move-number">0</span>
+          </div>
+        </div>
+
+        <div class="panel-card">
+          <div class="panel-title">Lista de Movimentos</div>
+          <div id="move-list" class="move-list"></div>
+        </div>
+
+        <div class="panel-card info-card">
+          <div class="panel-title">Dicas</div>
+          <ul class="info-list">
+            <li>Clique sobre uma peça para ver as possíveis jogadas.</li>
+            <li>Clique em um destino para executar o movimento.</li>
+            <li>Peças tropeçam em peças próprias e capturam inimigas.</li>
+            <li>Descubra o xadrez e aproveite!</li>
+          </ul>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="game-footer">
+    <p>Feito com ♟ por <a href="..">Cleiton Ndona</a> · Baseado em <a href="https://github.com/jhlywa/chess.js" target="_blank" rel="noopener">chess.js</a></p>
+  </footer>
+
+  <script type="module" src="script.mjs"></script>
+</body>
+</html>

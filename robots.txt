@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://cleitonsimiaondonac2-cyber.github.io/portfolio/sitemap.xml
